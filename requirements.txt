@@ -1,0 +1,36 @@
+# GreenLensAI Dependencies
+# Compatible with Windows 11 and Linux
+
+# Web Frameworks
+Django>=5.0,<7.0
+djangorestframework>=3.14.0
+django-cors-headers>=4.3.0
+fastapi>=0.110.0
+uvicorn>=0.28.0
+python-multipart>=0.0.9
+
+# Database
+psycopg2-binary>=2.9.9
+python-dotenv>=1.0.0
+
+# Deep Learning & Computer Vision
+torch>=2.2.0
+torchvision>=0.17.0
+albumentations>=1.4.0
+opencv-python-headless>=4.9.0
+pillow>=10.0.0
+numpy>=1.26.0
+
+# NLP, Vector Search & LLM
+transformers>=4.40.0
+accelerate>=0.28.0
+sentence-transformers>=2.7.0
+qdrant-client>=1.9.0
+PyPDF2>=3.0.0
+
+# Utilities & Services
+requests>=2.31.0
+passlib>=1.7.4
+pydantic>=2.0.0
+openai>=1.0.0
+twilio>=8.0.0
